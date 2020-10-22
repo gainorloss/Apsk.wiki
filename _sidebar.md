@@ -1,3 +1,1 @@
-* [Welcome](https://www.baidu.com)
-
-* [Welcome](https://www.baidu.com)
+* [Home](https://github.com/gainorloss/Apsk/wiki)
